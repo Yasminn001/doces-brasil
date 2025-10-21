@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yas Sweets - A Doce História do Brasil</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Reset e configurações básicas */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --marrom-principal: #8B4513;
+            --marrom-claro: #A0522D;
+            --marrom-escuro: #654321;
+            --bege: #F5DEB3;
+            --caramelo: #D2691E;
+            --chocolate: #7B3F00;
+            --branco: #FFFFFF;
+            --cinza-claro: #F5F5F5;
+            --verde-brasil: #009639;
+            --amarelo-brasil: #FEDF00;
+            --azul-brasil: #012169;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5deb3 0%, #f8f4e9 100%);
+            overflow-x: hidden;
+        }
+
+        /* Estilos de acessibilidade para foco */
+        a:focus, button:focus {
+            outline: 3px solid var(--marrom-escuro);
+            outline-offset: 2px;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(135deg, var(--marrom-principal) 0%, var(--marrom-escuro) 100%);
+            color: var(--branco);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span {
+            color: var(--bege);
+        }
+
+        .logo-icon {
+            color: var(--bege);
+            font-size: 2rem;
+        }
+
+        /* Navegação */
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav li {
+            margin-left: 1.5rem;
+            position: relative;
+        }
+
+        nav a {
+            color: var(--branco);
+            text-decoration: none;
+            padding: 0.5rem;
+            border-radius: 4px;
+            transition: all 0.3s;
+            font-weight: 500;
+        }
+
+        nav a:hover, nav a:focus {
+            background-color: var(--marrom-claro);
+            transform: translateY(-2px);
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--bege);
+            transition: width 0.3s;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        /* Conteúdo principal */
+        main {
+            padding: 2rem 0;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(139, 69, 19, 0.85), rgba(101, 67, 33, 0.9)), url('https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--branco);
+            text-align: center;
+            padding: 6rem 1rem;
+            margin-bottom: 3rem;
+            border-radius: 12px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="%23f5deb3" opacity="0.1"><path d="M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z"></path></svg>');
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            position: relative;
+        }
+
+        .hero h1::after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 4px;
+            background: var(--bege);
+            margin: 1rem auto;
+            border-radius: 2px;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            line-height: 1.8;
+        }
+
+        /* Seção de doces */
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--marrom-escuro);
+            font-size: 2.5rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(to right, var(--marrom-principal), var(--caramelo));
+            margin: 1rem auto;
+            border-radius: 2px;
+        }
+
+        .doces-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .doce-card {
+            background-color: var(--branco);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            position: relative;
+        }
+
+        .doce-card:hover, .doce-card:focus-within {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .doce-card:focus {
+            outline: none;
+        }
+
+        .doce-imagem {
+            width: 100%;
+            height: 200px;
+            background-color: var(--marrom-claro);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            flex-shrink: 0;
+            position: relative;
+        }
+
+        .doce-imagem img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .doce-card:hover .doce-imagem img {
+            transform: scale(1.1);
+        }
+
+        .doce-tag {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--marrom-principal);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .doce-info {
+            padding: 1.5rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .doce-info h3 {
+            margin-bottom: 0.5rem;
+            color: var(--marrom-escuro);
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .doce-info h3 i {
+            color: var(--caramelo);
+        }
+
+        .doce-info p {
+            color: #666;
+            margin-bottom: 1rem;
+            flex-grow: 1;
+            line-height: 1.6;
+        }
+
+        .doce-origem {
+            font-weight: bold;
+            color: var(--caramelo);
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .doce-origem i {
+            color: var(--marrom-escuro);
+        }
+
+        /* Botões */
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--marrom-principal) 0%, var(--caramelo) 100%);
+            color: var(--branco);
+            padding: 0.8rem 1.8rem;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(139, 69, 19, 0.3);
+        }
+
+        .btn:hover, .btn:focus {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(139, 69, 19, 0.4);
+            background: linear-gradient(135deg, var(--marrom-escuro) 0%, var(--marrom-principal) 100%);
+        }
+
+        /* Seção de história */
+        .historia {
+            background: linear-gradient(135deg, var(--cinza-claro) 0%, var(--branco) 100%);
+            padding: 5rem 0;
+            margin-top: 2rem;
+            position: relative;
+        }
+
+        .historia::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 10px;
+            background: linear-gradient(to right, var(--verde-brasil), var(--amarelo-brasil), var(--azul-brasil));
+        }
+
+        .historia-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .historia-texto h3 {
+            color: var(--marrom-escuro);
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+            position: relative;
+        }
+
+        .historia-texto h3::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--marrom-principal);
+            margin-top: 0.5rem;
+            border-radius: 2px;
+        }
+
+        .historia-texto p {
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        .historia-imagem {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            transform: rotate(2deg);
+            transition: transform 0.5s;
+        }
+
+        .historia-imagem:hover {
+            transform: rotate(0deg) scale(1.02);
+        }
+
+        .historia-imagem img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Seção de regiões */
+        .regioes {
+            padding: 5rem 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%23f5f5f5"/><path d="M0 0L100 100M100 0L0 100" stroke="%23e0e0e0" stroke-width="1"/></svg>');
+        }
+
+        .regioes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .regiao-card {
+            background-color: var(--branco);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .regiao-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .regiao-imagem {
+            height: 200px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .regiao-imagem::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50%;
+            background: linear-gradient(transparent, rgba(0,0,0,0.7));
+        }
+
+        .regiao-imagem img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .regiao-card:hover .regiao-imagem img {
+            transform: scale(1.1);
+        }
+
+        .regiao-info {
+            padding: 1.5rem;
+            position: relative;
+        }
+
+        .regiao-info h3 {
+            color: var(--marrom-escuro);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .regiao-info h3 i {
+            color: var(--caramelo);
+        }
+
+        .regiao-info p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Rodapé */
+        footer {
+            background: linear-gradient(135deg, var(--marrom-escuro) 0%, #45220a 100%);
+            color: var(--branco);
+            padding: 4rem 0 1rem;
+            position: relative;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(to right, var(--verde-brasil), var(--amarelo-brasil), var(--azul-brasil));
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            color: var(--bege);
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+            position: relative;
+        }
+
+        .footer-section h4::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 3px;
+            background: var(--bege);
+            margin-top: 0.5rem;
+            border-radius: 2px;
+        }
+
+        .footer-description {
+            margin: 1rem 0;
+            line-height: 1.6;
+            color: var(--bege);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--bege);
+            border-radius: 50%;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover,
+        .social-links a:focus {
+            background: var(--bege);
+            color: var(--marrom-escuro);
+            transform: translateY(-3px);
+        }
+
+        .contact-info p,
+        .business-hours p {
+            margin-bottom: 0.8rem;
+            color: var(--bege);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .footer-links a {
+            color: var(--bege);
+            text-decoration: none;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-links a:hover,
+        .footer-links a:focus {
+            color: var(--branco);
+            transform: translateX(5px);
+        }
+
+        .footer-links a i {
+            width: 20px;
+            text-align: center;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(245, 222, 179, 0.3);
+            padding-top: 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .copyright {
+            text-align: right;
+            color: var(--bege);
+        }
+
+        .copyright p {
+            margin-bottom: 0.25rem;
+        }
+
+        /* Responsividade */
+        @media (max-width: 992px) {
+            .historia-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .historia-imagem {
+                order: -1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            nav ul {
+                margin-top: 1rem;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 0.5rem;
+            }
+
+            nav li {
+                margin: 0;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .doces-grid {
+                grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .social-links {
+                justify-content: center;
+            }
+        }
+
+        /* Animações */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .doce-card, .regiao-card {
+            animation: fadeIn 0.6s ease forwards;
+        }
+
+        /* Estilos para leitores de tela (ocultos visualmente) */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header role="banner">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-cookie-bite logo-icon"></i>
+                    <div>Yas <span>Sweets</span></div>
+                </div>
+                <nav role="navigation" aria-label="Menu principal">
+                    <ul>
+                        <li><a href="#inicio" aria-label="Ir para a seção inicial"><i class="fas fa-home"></i> Início</a></li>
+                        <li><a href="#doces" aria-label="Ir para a seção de doces"><i class="fas fa-candy-cane"></i> Doces</a></li>
+                        <li><a href="#historia" aria-label="Ir para a seção de história"><i class="fas fa-book"></i> História</a></li>
+                        <li><a href="#regioes" aria-label="Ir para a seção de regiões"><i class="fas fa-map-marked-alt"></i> Regiões</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main role="main" id="inicio">
+        <!-- Seção hero -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <h1 id="hero-title">A Doce História do Brasil</h1>
+                <p>Descubra as origens, tradições e segredos dos sabores que adoçam o coração do nosso país. Uma viagem pela rica cultura dos doces brasileiros.</p>
+                <a href="#doces" class="btn" aria-label="Explore nossos doces">Explorar Doces <i class="fas fa-arrow-down"></i></a>
+            </div>
+        </section>
+
+        <!-- Seção de doces -->
+        <section id="doces" aria-labelledby="doces-title">
+            <div class="container">
+                <h2 id="doces-title" class="section-title">Doces Tradicionais Brasileiros</h2>
+                <div class="doces-grid">
+                    <!-- Brigadeiro -->
+                    <article class="doce-card" tabindex="0" role="article" aria-labelledby="brigadeiro-title">
+                        <div class="doce-imagem">
+                            <img src="brigadeiro.jpg" alt="Brigadeiros em forminhas coloridas" loading="lazy">
+                            <div class="doce-tag">Clássico</div>
+                        </div>
+                        <div class="doce-info">
+                            <h3 id="brigadeiro-title"><i class="fas fa-star"></i> Brigadeiro</h3>
+                            <p>O mais famoso doce brasileiro, criado na década de 1940 como uma homenagem ao brigadeiro Eduardo Gomes durante sua campanha presidencial.</p>
+                            <div class="doce-origem"><i class="fas fa-map-marker-alt"></i> Origem: Rio de Janeiro, década de 1940</div>
+                            <button class="btn" style="margin-top: auto;" aria-label="Saiba mais sobre brigadeiro">Saiba Mais</button>
+                        </div>
+                    </article>
+
+                    <!-- Beijinho -->
+                    <article class="doce-card" tabindex="0" role="article" aria-labelledby="beijinho-title">
+                        <div class="doce-imagem">
+                            <img src="beijinho.jpg" alt="Beijinhos decorados com cravos" loading="lazy">
+                            <div class="doce-tag">Tradicional</div>
+                        </div>
+                        <div class="doce-info">
+                            <h3 id="beijinho-title"><i class="fas fa-kiss-wink-heart"></i> Beijinho</h3>
+                            <p>Também conhecido como "branquinho", este doce de coco tem origem portuguesa e se popularizou no Brasil como companheiro do brigadeiro em festas.</p>
+                            <div class="doce-origem"><i class="fas fa-map-marker-alt"></i> Origem: Influência portuguesa</div>
+                            <button class="btn" style="margin-top: auto;" aria-label="Saiba mais sobre beijinho">Saiba Mais</button>
+                        </div>
+                    </article>
+
+                    <!-- Quindim -->
+                    <article class="doce-card" tabindex="0" role="article" aria-labelledby="quindim-title">
+                        <div class="doce-imagem">
+                            <img src="quindim.jpg" alt="Quindins dourados em forminhas" loading="lazy">
+                            <div class="doce-tag">Baiano</div>
+                        </div>
+                        <div class="doce-info">
+                            <h3 id="quindim-title"><i class="fas fa-egg"></i> Quindim</h3>
+                            <p>Doce de origem africana trazido ao Brasil durante o período colonial, feito com coco, gemas de ovos e açúcar, caracterizado por sua cor amarelo-dourado intensa.</p>
+                            <div class="doce-origem"><i class="fas fa-map-marker-alt"></i> Origem: Influência africana, Bahia</div>
+                            <button class="btn" style="margin-top: auto;" aria-label="Saiba mais sobre quindim">Saiba Mais</button>
+                        </div>
+                    </article>
+
+                    <!-- Cocada -->
+                    <article class="doce-card" tabindex="0" role="article" aria-labelledby="cocada-title">
+                        <div class="doce-imagem">
+                            <img src="cocada.jpg" alt="Cocadas brancas e pretas" loading="lazy">
+                            <div class="doce-tag">Nordestino</div>
+                        </div>
+                        <div class="doce-info">
+                            <h3 id="cocada-title"><i class="fas fa-cookie"></i> Cocada</h3>
+                            <p>Doce típico do litoral brasileiro, especialmente do Nordeste. Sua versão mais simples leva apenas coco e açúcar, mas existem variações com leite condensado e outros ingredientes.</p>
+                            <div class="doce-origem"><i class="fas fa-map-marker-alt"></i> Origem: Nordeste brasileiro</div>
+                            <button class="btn" style="margin-top: auto;" aria-label="Saiba mais sobre cocada">Saiba Mais</button>
+                        </div>
+                    </article>
+
+                    <!-- Pé de Moleque -->
+                    <article class="doce-card" tabindex="0" role="article" aria-labelledby="pe-moleque-title">
+                        <div class="doce-imagem">
+                            <img src="peDeMoleque.jpg" alt="Pé de moleque em pedaços" loading="lazy">
+                            <div class="doce-tag">Caipira</div>
+                        </div>
+                        <div class="doce-info">
+                            <h3 id="pe-moleque-title"><i class="fas fa-peanut"></i> Pé de Moleque</h3>
+                            <p>Doce tradicional das festas juninas, feito com amendoim e rapadura ou açúcar derretido. O nome faz referência às pedras das ruas de paralelepípedo, onde as crianças brincavam.</p>
+                            <div class="doce-origem"><i class="fas fa-map-marker-alt"></i> Origem: Interior do Brasil</div>
+                            <button class="btn" style="margin-top: auto;" aria-label="Saiba mais sobre pé de moleque">Saiba Mais</button>
+                        </div>
+                    </article>
+
+                    <!-- Canjica -->
+                    <article class="doce-card" tabindex="0" role="article" aria-labelledby="canjica-title">
+                        <div class="doce-imagem">
+                            <img src="canjica.jpg" alt="Canjica cremosa em tigela" loading="lazy">
+                            <div class="doce-tag">Junina</div>
+                        </div>
+                        <div class="doce-info">
+                            <h3 id="canjica-title"><i class="fas fa-mortar-pestle"></i> Canjica</h3>
+                            <p>Também conhecida como mugunzá no Nordeste, este doce de milho branco é típico das festas juninas. Tem origem indígena e foi adaptada com ingredientes portugueses como leite e canela.</p>
+                            <div class="doce-origem"><i class="fas fa-map-marker-alt"></i> Origem: Influência indígena</div>
+                            <button class="btn" style="margin-top: auto;" aria-label="Saiba mais sobre canjica">Saiba Mais</button>
+                        </div>
+                    </article>
+
+                    
+                    <!-- Olho de Sogra -->
+                    <article class="doce-card" tabindex="0" role="article" aria-labelledby="olho-sogra-title">
+                        <div class="doce-imagem">
+                            <img src="olhoDeSogra.jpg" alt="Olhos de sogra - ameixas recheadas com coco" loading="lazy">
+                            <div class="doce-tag">Festa</div>
+                        </div>
+                        <div class="doce-info">
+                            <h3 id="olho-sogra-title"><i class="fas fa-eye"></i> Olho de Sogra</h3>
+                            <p>Doce de ameixa recheada com coco queimado, uma combinação perfeita de sabores. Tradicional em festas de aniversário e comemorações familiares.</p>
+                            <div class="doce-origem"><i class="fas fa-map-marker-alt"></i> Origem: Sudeste do Brasil</div>
+                            <button class="btn" style="margin-top: auto;" aria-label="Saiba mais sobre olho de sogra">Saiba Mais</button>
+                        </div>
+                    </article>
+
+                    <!-- Pudim -->
+                    <article class="doce-card" tabindex="0" role="article" aria-labelledby="pudim-title">
+                        <div class="doce-imagem">
+                            <img src="pudim.jpg" alt="Pudim de leite condensado com calda" loading="lazy">
+                            <div class="doce-tag">Sobremesa</div>
+                        </div>
+                        <div class="doce-info">
+                            <h3 id="pudim-title"><i class="fas fa-utensil-spoon"></i> Pudim de Leite</h3>
+                            <p>Clássico pudim de leite condensado com calda de caramelo, cremoso e saboroso. Uma das sobremesas mais amadas pelos brasileiros.</p>
+                            <div class="doce-origem"><i class="fas fa-map-marker-alt"></i> Origem: Influência portuguesa</div>
+                            <button class="btn" style="margin-top: auto;" aria-label="Saiba mais sobre pudim">Saiba Mais</button>
+                        </div>
+                    </article>
+
+                    <!-- Bala de Coco -->
+                    <article class="doce-card" tabindex="0" role="article" aria-labelledby="bala-coco-title">
+                        <div class="doce-imagem">
+                            <img src="bala.jpg" alt="Balas de coco caseiras" loading="lazy">
+                            <div class="doce-tag">Caseiro</div>
+                        </div>
+                        <div class="doce-info">
+                            <h3 id="bala-coco-title"><i class="fas fa-candy-cane"></i> Bala de Coco</h3>
+                            <p>Doce simples e delicioso feito com coco ralado e açúcar, muito comum no Nordeste brasileiro. Pode ser encontrada em diferentes formatos e cores.</p>
+                            <div class="doce-origem"><i class="fas fa-map-marker-alt"></i> Origem: Nordeste brasileiro</div>
+                            <button class="btn" style="margin-top: auto;" aria-label="Saiba mais sobre bala de coco">Saiba Mais</button>
+                        </div>
+                    </article>
+
+                    <!-- Romeu e Julieta -->
+                    <article class="doce-card" tabindex="0" role="article" aria-labelledby="romeu-julieta-title">
+                        <div class="doce-imagem">
+                            <img src="romeuJulieta.jpg" alt="Goiabada com queijo minas" loading="lazy">
+                            <div class="doce-tag">Clássico</div>
+                        </div>
+                        <div class="doce-info">
+                            <h3 id="romeu-julieta-title"><i class="fas fa-cheese"></i> Romeu e Julieta</h3>
+                            <p>A clássica combinação de goiabada com queijo minas, representando o doce e o salgado em perfeita harmonia. Um dos casamentos mais famosos da culinária brasileira.</p>
+                            <div class="doce-origem"><i class="fas fa-map-marker-alt"></i> Origem: Sudeste brasileiro</div>
+                            <button class="btn" style="margin-top: auto;" aria-label="Saiba mais sobre romeu e julieta">Saiba Mais</button>
+                        </div>
+                    </article>
+
+                    <!-- Cuscuz Doce -->
+                    <article class="doce-card" tabindex="0" role="article" aria-labelledby="cuscuz-doce-title">
+                        <div class="doce-imagem">
+                            <img src="cuzcuz.jpg" alt="Cuscuz doce com coco" loading="lazy">
+                            <div class="doce-tag">Nordestino</div>
+                        </div>
+                        <div class="doce-info">
+                            <h3 id="cuscuz-doce-title"><i class="fas fa-utensils"></i> Cuscuz Doce</h3>
+                            <p>Delicioso doce nordestino feito com tapioca granulada, leite de coco, açúcar e canela. De textura macia e sabor marcante, é tradicionalmente cozido no vapor e servido quente no café da manhã ou lanche da tarde.</p>
+                            <div class="doce-origem"><i class="fas fa-map-marker-alt"></i> Origem: Nordeste brasileiro</div>
+                            <button class="btn" style="margin-top: auto;" aria-label="Saiba mais sobre cuscuz doce">Saiba Mais</button>
+                        </div>
+                    </article>
+
+                    <!-- Bolo de Rolo -->
+                    <article class="doce-card" tabindex="0" role="article" aria-labelledby="bolo-rolo-title">
+                        <div class="doce-imagem">
+                            <img src="boloDeRolo.jpg" alt="Bolo de rolo pernambucano" loading="lazy">
+                            <div class="doce-tag">Patrimônio</div>
+                        </div>
+                        <div class="doce-info">
+                            <h3 id="bolo-rolo-title"><i class="fas fa-cake"></i> Bolo de Rolo</h3>
+                            <p>Patrimônio cultural e imaterial de Pernambuco, este bolo fino e recheado com goiabada é uma adaptação do bolo português colchão de noiva.</p>
+                            <div class="doce-origem"><i class="fas fa-map-marker-alt"></i> Origem: Pernambuco</div>
+                            <button class="btn" style="margin-top: auto;" aria-label="Saiba mais sobre bolo de rolo">Saiba Mais</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de história -->
+        <section id="historia" class="historia" aria-labelledby="historia-title">
+            <div class="container">
+                <h2 id="historia-title" class="section-title">História da Confeitaria no Brasil</h2>
+                <div class="historia-content">
+                    <div class="historia-texto">
+                        <h3>As Origens Multiculturais dos Doces Brasileiros</h3>
+                        <p>A doçaria brasileira é resultado de uma rica mistura de influências indígenas, africanas e europeias. Os portugueses trouxeram as técnicas de confeitaria e ingredientes como o açúcar, enquanto os povos indígenas contribuíram com frutas nativas e a mandioca.</p>
+                        <p>Os escravizados africanos, por sua vez, adaptaram receitas europeias com ingredientes locais e criaram doces como o quindim e o acarajé (que originalmente era doce). A culinária conventual portuguesa, com suas receitas à base de ovos e açúcar, também exerceu forte influência.</p>
+                        <p>Com o tempo, cada região do Brasil desenvolveu suas especialidades doces, refletindo os ingredientes disponíveis e as tradições culturais locais. Do Norte ao Sul, nossa doçaria conta a história da formação do povo brasileiro.</p>
+                        <a href="#" class="btn">Conheça Nossa História Completa</a>
+                    </div>
+                    <div class="historia-imagem">
+                        <img src="brasil.jpg" alt="Cozinha tradicional brasileira antiga" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de regiões -->
+        <section id="regioes" class="regioes" aria-labelledby="regioes-title">
+            <div class="container">
+                <h2 id="regioes-title" class="section-title">Doces por Região do Brasil</h2>
+                <div class="regioes-grid">
+                    <div class="regiao-card">
+                        <div class="regiao-imagem">
+                            <img src="nordeste.jpg" alt="Paisagem do Nordeste brasileiro" loading="lazy">
+                        </div>
+                        <div class="regiao-info">
+                            <h3><i class="fas fa-sun"></i> Nordeste</h3>
+                            <p>Região com forte influência africana, conhecida por doces como bolo de rolo, cartola, cuscuz doce, queijadinha e diversos doces de frutas regionais como umbu, cajá e seriguela.</p>
+                        </div>
+                    </div>
+                    <div class="regiao-card">
+                        <div class="regiao-imagem">
+                            <img src="sudeste.jpg" alt="Paisagem do Sudeste brasileiro" loading="lazy">
+                        </div>
+                        <div class="regiao-info">
+                            <h3><i class="fas fa-city"></i> Sudeste</h3>
+                            <p>Berço do brigadeiro e do beijinho, esta região também é conhecida pelo pão de mel, goiabada cascão, queijo minas com goiabada (romeu e julieta) e doces de festa junina.</p>
+                        </div>
+                    </div>
+                    <div class="regiao-card">
+                        <div class="regiao-imagem">
+                            <img src="sul.jpg" alt="Paisagem do Sul brasileiro" loading="lazy">
+                        </div>
+                        <div class="regiao-info">
+                            <h3><i class="fas fa-mountain"></i> Sul</h3>
+                            <p>Influenciada pela imigração europeia, destaca-se por doces como cuca, strudel (apfelstrudel), sagu, quindim de erva-mate e doces de pinheiro e pinhão.</p>
+                        </div>
+                    </div>
+                    <div class="regiao-card">
+                        <div class="regiao-imagem">
+                            <img src="norte.jpg" alt="Paisagem do Norte brasileiro" loading="lazy">
+                        </div>
+                        <div class="regiao-info">
+                            <h3><i class="fas fa-tree"></i> Norte</h3>
+                            <p>Região com forte influência indígena, conhecida por doces de frutas regionais como açaí, cupuaçu, bacuri e taperebá, além do doce de castanha-do-pará e tapioca.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer role="contentinfo">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="logo">
+                    <i class="fas fa-cookie-bite logo-icon"></i>
+                    <div>Yas <span>Sweets</span></div>
+                </div>
+                <p class="footer-description">
+                    Explorando e preservando a rica história dos doces brasileiros. 
+                    Um projeto dedicado à cultura e tradições da confeitaria nacional.
+                </p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/yariibeiro?igsh=MXRkMm56NWt6YXAxYg%3D%3D&utm_source=qr" target="_blank" aria-label="Visite nosso Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://github.com/Yasminn001" target="_blank" aria-label="Acesse nosso GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/" target="_blank" aria-label="Conecte-se no LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://www.youtube.com/" target="_blank" aria-label="Acompanhe nosso canal no YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contato</h4>
+                <div class="contact-info">
+                    <p><i class="fas fa-envelope"></i> contato@yassweets.com.br</p>
+                    <p><i class="fas fa-map-marker-alt"></i> São Paulo - SP, Brasil</p>
+                    <p><i class="fas fa-phone"></i> (11) 9999-9999</p>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Links Rápidos</h4>
+                <div class="footer-links">
+                    <a href="#doces"><i class="fas fa-arrow-right"></i> Doces Tradicionais</a>
+                    <a href="#historia"><i class="fas fa-arrow-right"></i> História</a>
+                    <a href="#regioes"><i class="fas fa-arrow-right"></i> Doces por Região</a>
+                    <a href="#"><i class="fas fa-arrow-right"></i> Glossário de Ingredientes</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Newsletter</h4>
+                <p class="footer-description">Receba curiosidades e histórias sobre doces brasileiros em seu e-mail.</p>
+                <form>
+                    <input type="email" placeholder="Seu e-mail" style="padding: 0.8rem; width: 100%; margin-bottom: 0.8rem; border-radius: 4px; border: 1px solid #ccc; background: rgba(255,255,255,0.1); color: white;">
+                    <button type="submit" class="btn" style="width: 100%;">Inscrever-se</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">
+                <p>&copy; 2023 Yas Sweets - Todos os direitos reservados</p>
+                <p>Projeto educacional sobre a cultura dos doces brasileiros</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script>
+        // Script para melhorar a acessibilidade e interatividade
+        document.addEventListener('DOMContentLoaded', function() {
+            // Adiciona funcionalidade aos botões "Saiba Mais"
+            const botoesSaibaMais = document.querySelectorAll('.doce-card .btn');
+            
+            botoesSaibaMais.forEach(botao => {
+                botao.addEventListener('click', function() {
+                    const nomeDoce = this.closest('.doce-card').querySelector('h3').textContent;
+                    alert(`Em breve: Página detalhada sobre ${nomeDoce}!`);
+                });
+                
+                // Adiciona navegação por teclado aos cards
+                botao.closest('.doce-card').addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        botao.click();
+                    }
+                });
+            });
+
+            // Suaviza a rolagem para âncoras
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Adiciona animação de entrada aos elementos
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            // Observa os cards para animação
+            document.querySelectorAll('.doce-card, .regiao-card').forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
